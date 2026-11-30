@@ -5831,8 +5831,8 @@ packages:
   util-deprecate@1.0.2:
     resolution: {integrity: sha512-EPD5q1uXyFxJpCrLnCc1nHnq3gOa6DZBocAIiI2TaSCA7VCJ1UJDMagCzIkXNsUYfD1daK//LTEQ8xiIbrHtcw==}
 
-  uuid@11.1.0:
-    resolution: {integrity: sha512-0/A9rDy9P7cJ+8w1c9WD9V//9Wj15Ce2MPz8Ri6032usz+NfePxx5AcN3bN+r6ZL6jEo066/yNYB3tn4pQEx+A==}
+  uuid@11.1.1:
+    resolution: {integrity: sha512-vIYxrBCC/N/K+Js3qSN88go7kIfNPssr/hHCesKCQNAjmgvYS2oqr69kIufEG+O4+PfezOH4EbIeHCfFov8ZgQ==}
     hasBin: true
 
   uuid@13.0.0:
@@ -6914,7 +6914,7 @@ snapshots:
       terminal-link: 4.0.0
       ts-node: 10.9.2(@types/node@24.13.2)(typescript@5.9.3)
       typescript: 5.9.3
-      uuid: 11.1.0
+      uuid: 11.1.1
       yaml: 2.8.2
       yargs: 17.7.2
       zod: 3.25.76
@@ -6981,7 +6981,7 @@ snapshots:
       parse-gitignore: 2.0.0
       semver: 7.7.4
       tmp-promise: 3.0.3
-      uuid: 11.1.0
+      uuid: 11.1.1
       write-file-atomic: 5.0.1
 
   '@netlify/dev-utils@4.3.2':
@@ -7041,7 +7041,7 @@ snapshots:
       tar: 7.5.9
       tmp-promise: 3.0.3
       urlpattern-polyfill: 8.0.2
-      uuid: 11.1.0
+      uuid: 11.1.1
 
   '@netlify/edge-functions-bootstrap@2.17.1': {}
 
@@ -12193,7 +12193,7 @@ snapshots:
 
   util-deprecate@1.0.2: {}
 
-  uuid@11.1.0: {}
+  uuid@11.1.1: {}
 
   uuid@13.0.0: {}
 
